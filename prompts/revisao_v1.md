@@ -1,0 +1,1 @@
+Write three short, independent questions that can be answered from the pages. For each item, provide the question in `prompt`, a `hint` that helps without revealing the answer, and a short explanation in `response`. Use `page` for the page number that supports the answer and include that number in the overall `pages` list.

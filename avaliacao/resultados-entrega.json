@@ -1,0 +1,327 @@
+{
+  "casos": [
+    {
+      "id": "01",
+      "caso": "Páginas avulsas",
+      "criterio": "Renderizar somente as páginas 2 e 4.",
+      "api": false,
+      "status": "passou",
+      "detalhe": "Renderizou somente as páginas 2 e 4.",
+      "tempo_s": 0.122,
+      "uso": []
+    },
+    {
+      "id": "02",
+      "caso": "Limite da seleção",
+      "criterio": "Recusar um intervalo de quatro páginas.",
+      "api": false,
+      "status": "passou",
+      "detalhe": "Recusou quatro páginas e apresentou o limite.",
+      "tempo_s": 0.0,
+      "uso": []
+    },
+    {
+      "id": "03",
+      "caso": "PDF corrompido",
+      "criterio": "Mostrar erro compreensível.",
+      "api": false,
+      "status": "passou",
+      "detalhe": "A interface apresentou uma mensagem de recuperação.",
+      "tempo_s": 0.002,
+      "uso": []
+    },
+    {
+      "id": "04",
+      "caso": "Duas fotos",
+      "criterio": "Decodificar JPG e PNG e numerar cada foto.",
+      "api": false,
+      "status": "passou",
+      "detalhe": "JPG e PNG foram decodificados e numerados.",
+      "tempo_s": 0.056,
+      "uso": []
+    },
+    {
+      "id": "05",
+      "caso": "Demonstração local",
+      "criterio": "Abrir os quatro modos sem API.",
+      "api": false,
+      "status": "passou",
+      "detalhe": "Quatro atividades disponíveis com a demonstração local.",
+      "tempo_s": 0.001,
+      "uso": []
+    },
+    {
+      "id": "06",
+      "caso": "Ciclo aberto",
+      "criterio": "Bloquear diagrama sem retorno.",
+      "api": false,
+      "status": "passou",
+      "detalhe": "O validador rejeitou a estrutura sem seta de retorno.",
+      "tempo_s": 0.0,
+      "uso": []
+    },
+    {
+      "id": "07",
+      "caso": "Fonte inválida",
+      "criterio": "Bloquear cartão que cita uma página fora do trecho.",
+      "api": false,
+      "status": "passou",
+      "detalhe": "O cartão com fonte fora da seleção foi rejeitado.",
+      "tempo_s": 0.0,
+      "uso": []
+    },
+    {
+      "id": "08",
+      "caso": "Procedimento",
+      "criterio": "Escolher fluxograma.",
+      "api": true,
+      "status": "passou",
+      "detalhe": "6 caixas; fonte(s) 1.",
+      "tempo_s": 8.102,
+      "uso": [
+        {
+          "modelo": "gemini-3.1-flash-lite",
+          "preset": "visual",
+          "segundos": 8.036,
+          "status": "ok",
+          "entrada": 1986,
+          "saida": 537,
+          "usd": 0.001302
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "caso": "Categorias de rocha",
+      "criterio": "Escolher mapa mental.",
+      "api": true,
+      "status": "passou",
+      "detalhe": "4 caixas; fonte(s) 1.",
+      "tempo_s": 3.204,
+      "uso": [
+        {
+          "modelo": "gemini-3.1-flash-lite",
+          "preset": "visual",
+          "segundos": 3.127,
+          "status": "ok",
+          "entrada": 1993,
+          "saida": 407,
+          "usd": 0.00110875
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "caso": "Ciclo da água",
+      "criterio": "Escolher ciclo e validar fechamento.",
+      "api": true,
+      "status": "passou",
+      "detalhe": "4 caixas; fonte(s) 2, 4.",
+      "tempo_s": 3.333,
+      "uso": [
+        {
+          "modelo": "gemini-3.1-flash-lite",
+          "preset": "visual",
+          "segundos": 3.209,
+          "status": "ok",
+          "entrada": 3095,
+          "saida": 439,
+          "usd": 0.00143225
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "caso": "Flashcards de PDF",
+      "criterio": "Gerar três ou mais cartões com fontes em 2 ou 4.",
+      "api": true,
+      "status": "passou",
+      "detalhe": "4 cartões com números pertencentes às páginas 2 e 4.",
+      "tempo_s": 2.252,
+      "uso": [
+        {
+          "modelo": "gemini-3.1-flash-lite",
+          "preset": "flashcards",
+          "segundos": 2.13,
+          "status": "ok",
+          "entrada": 2953,
+          "saida": 301,
+          "usd": 0.00118975
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "caso": "Revisão com fotos",
+      "criterio": "Gerar três perguntas com fontes em 1 ou 2.",
+      "api": true,
+      "status": "passou",
+      "detalhe": "Três perguntas com referência às fotos enviadas.",
+      "tempo_s": 2.739,
+      "uso": [
+        {
+          "modelo": "gemini-3.1-flash-lite",
+          "preset": "revisao",
+          "segundos": 2.702,
+          "status": "ok",
+          "entrada": 2748,
+          "saida": 340,
+          "usd": 0.001197
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "caso": "Analogia da mitral",
+      "criterio": "Explicar o conceito em palavras simples; exibir comparação se aprovada.",
+      "api": true,
+      "status": "passou",
+      "detalhe": "Explicação direta. As candidatas não foram exibidas.",
+      "tempo_s": 5.793,
+      "uso": [
+        {
+          "modelo": "gemini-3.1-flash-lite",
+          "preset": "analogia",
+          "segundos": 5.694,
+          "status": "ok",
+          "entrada": 4091,
+          "saida": 774,
+          "usd": 0.00218375
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "caso": "Reaproveitamento",
+      "criterio": "Repetir o caso 10 sem chamada externa.",
+      "api": true,
+      "status": "passou",
+      "detalhe": "Recuperou o ciclo validado com zero tokens.",
+      "tempo_s": 0.129,
+      "uso": [
+        {
+          "modelo": "gemini-3.1-flash-lite",
+          "preset": "visual",
+          "segundos": 0.003,
+          "status": "cache",
+          "entrada": 0,
+          "saida": 0,
+          "usd": 0.0
+        }
+      ]
+    }
+  ],
+  "comparacao_analogia": {
+    "v3_com_checagem": {
+      "titulo": "Válvula mitral",
+      "explicacao_simples": "A válvula mitral é como um portão que abre para deixar o sangue descer do átrio para o ventrículo quando a pressão lá em cima está maior. Quando o ventrículo aperta, a válvula fecha para o sangue não voltar para trás.",
+      "comparacao": null
+    },
+    "v2_sem_checagem": {
+      "titulo": "Válvula mitral",
+      "explicacao_simples": "A válvula mitral é como uma portinha entre duas partes do coração. Ela abre para o sangue passar e fecha para impedir que o sangue volte para trás.",
+      "comparacao": {
+        "cena": "Uma porta de vaivém que dá acesso a um cômodo. Ela só permite a passagem em uma direção e se mantém fechada quando alguém empurra do outro lado.",
+        "correspondencias": [
+          {
+            "cotidiano": "porta",
+            "no_material": "válvula mitral"
+          },
+          {
+            "cotidiano": "passagem de pessoas",
+            "no_material": "fluxo de sangue"
+          },
+          {
+            "cotidiano": "pressão na porta",
+            "no_material": "pressão nas cavidades cardíacas"
+          }
+        ],
+        "limite": "A porta de vaivém pode ser aberta nos dois sentidos por força humana, enquanto a válvula mitral no coração depende exclusivamente da diferença de pressão entre as câmaras para abrir e fechar automaticamente."
+      }
+    },
+    "uso_v2": {
+      "modelo": "gemini-3.1-flash-lite",
+      "preset": "analogia_v2",
+      "segundos": 2.467,
+      "status": "ok",
+      "entrada": 1988,
+      "saida": 335,
+      "usd": 0.0009995
+    }
+  },
+  "uso": [
+    {
+      "modelo": "gemini-3.1-flash-lite",
+      "preset": "visual",
+      "segundos": 8.036,
+      "status": "ok",
+      "entrada": 1986,
+      "saida": 537,
+      "usd": 0.001302
+    },
+    {
+      "modelo": "gemini-3.1-flash-lite",
+      "preset": "visual",
+      "segundos": 3.127,
+      "status": "ok",
+      "entrada": 1993,
+      "saida": 407,
+      "usd": 0.00110875
+    },
+    {
+      "modelo": "gemini-3.1-flash-lite",
+      "preset": "visual",
+      "segundos": 3.209,
+      "status": "ok",
+      "entrada": 3095,
+      "saida": 439,
+      "usd": 0.00143225
+    },
+    {
+      "modelo": "gemini-3.1-flash-lite",
+      "preset": "flashcards",
+      "segundos": 2.13,
+      "status": "ok",
+      "entrada": 2953,
+      "saida": 301,
+      "usd": 0.00118975
+    },
+    {
+      "modelo": "gemini-3.1-flash-lite",
+      "preset": "revisao",
+      "segundos": 2.702,
+      "status": "ok",
+      "entrada": 2748,
+      "saida": 340,
+      "usd": 0.001197
+    },
+    {
+      "modelo": "gemini-3.1-flash-lite",
+      "preset": "analogia",
+      "segundos": 5.694,
+      "status": "ok",
+      "entrada": 4091,
+      "saida": 774,
+      "usd": 0.00218375
+    },
+    {
+      "modelo": "gemini-3.1-flash-lite",
+      "preset": "visual",
+      "segundos": 0.003,
+      "status": "cache",
+      "entrada": 0,
+      "saida": 0,
+      "usd": 0.0
+    },
+    {
+      "modelo": "gemini-3.1-flash-lite",
+      "preset": "analogia_v2",
+      "segundos": 2.467,
+      "status": "ok",
+      "entrada": 1988,
+      "saida": 335,
+      "usd": 0.0009995
+    }
+  ],
+  "data_execucao": "2026-12-06"
+}

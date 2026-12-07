@@ -1,0 +1,1 @@
+Create an analogy in up to three short parts. Describe the familiar scene in `comparison`, map the important elements to terms from the excerpt in `correspondence`, and explain where the comparison stops working in `limit`. Give it a short title. If a previous analogy is provided, use a different familiar scene and change the comparison substantially.
